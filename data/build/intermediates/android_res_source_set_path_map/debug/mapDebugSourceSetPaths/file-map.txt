@@ -1,0 +1,9 @@
+com.bwi.fmcgmob.data-pngs-0 /home/brunodoss/development/docs/FMCG/FMCGMOB/data/build/generated/res/pngs/debug
+com.bwi.fmcgmob.data-updated_navigation_xml-1 /home/brunodoss/development/docs/FMCG/FMCGMOB/data/build/generated/updated_navigation_xml/debug
+com.bwi.fmcgmob.data-mergeDebugResources-2 /home/brunodoss/development/docs/FMCG/FMCGMOB/data/build/intermediates/incremental/debug/mergeDebugResources/merged.dir
+com.bwi.fmcgmob.data-mergeDebugResources-3 /home/brunodoss/development/docs/FMCG/FMCGMOB/data/build/intermediates/incremental/debug/mergeDebugResources/stripped.dir
+com.bwi.fmcgmob.data-debug-4 /home/brunodoss/development/docs/FMCG/FMCGMOB/data/build/intermediates/merged_res/debug/mergeDebugResources
+com.bwi.fmcgmob.data-debug-5 /home/brunodoss/development/docs/FMCG/FMCGMOB/data/build/intermediates/packaged_res/debug/packageDebugResources
+com.bwi.fmcgmob.data-debug-6 /home/brunodoss/development/docs/FMCG/FMCGMOB/data/src/debug/res
+com.bwi.fmcgmob.data-main-7 /home/brunodoss/development/docs/FMCG/FMCGMOB/data/src/main/res
+gradleHome-0 /home/brunodoss/.gradle

@@ -1,0 +1,16 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/brunodoss/development/docs/FMCG/FMCGMOB/data/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest10736014190574021396.xml:2:13-83
+INJECTED from /home/brunodoss/development/docs/FMCG/FMCGMOB/data/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest10736014190574021396.xml:2:13-83
+	package
+		INJECTED from /home/brunodoss/development/docs/FMCG/FMCGMOB/data/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest10736014190574021396.xml
+	xmlns:android
+		ADDED from /home/brunodoss/development/docs/FMCG/FMCGMOB/data/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest10736014190574021396.xml:2:23-81
+uses-sdk
+INJECTED from /home/brunodoss/development/docs/FMCG/FMCGMOB/data/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest10736014190574021396.xml reason: use-sdk injection requested
+INJECTED from /home/brunodoss/development/docs/FMCG/FMCGMOB/data/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest10736014190574021396.xml
+INJECTED from /home/brunodoss/development/docs/FMCG/FMCGMOB/data/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest10736014190574021396.xml
+	android:targetSdkVersion
+		INJECTED from /home/brunodoss/development/docs/FMCG/FMCGMOB/data/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest10736014190574021396.xml
+	android:minSdkVersion
+		INJECTED from /home/brunodoss/development/docs/FMCG/FMCGMOB/data/build/intermediates/tmp/ProcessLibraryManifest/debug/tempAndroidManifest10736014190574021396.xml
